@@ -1,0 +1,7 @@
+{
+  "name": "MY_placement",
+  "description": "A high-performance placement tracking dashboard with integrated AI-powered job discovery and GitHub portfolio analysis via Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
